@@ -12,13 +12,13 @@ x install checkov
 
 ## Code insight
 
-Total: **742,113** lines of code across **9206** files in the top 5 languages.
+Total: **742,587** lines of code across **9209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 367,706 | 0 | 319 | 949 |
-| Python | 197,218 | 7,331 | 45,984 | 4699 |
-| Hcl | 106,186 | 3,467 | 20,817 | 1569 |
+| Python | 197,277 | 7,346 | 45,987 | 4699 |
+| Hcl | 106,601 | 3,485 | 20,897 | 1572 |
 | Yaml | 54,273 | 1,483 | 1,300 | 1985 |
 | Css | 9,079 | 311 | 1,435 | 4 |
 
@@ -49,12 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 14 | 67 | 3 | 35 | 0 |
-| last60d | 2026-10-13 | 0 | 20 | 94 | 4 | 56 | 0 |
-| 90d | 2026-09-13 | 0 | 34 | 122 | 5 | 67 | 0 |
-| last180d | 2026-06-15 | 0 | 50 | 171 | 8 | 91 | 0 |
-| 360d | 2025-12-17 | 0 | 99 | 189 | 39 | 113 | 0 |
-| last720d | 2024-12-22 | 0 | 277 | 192 | 220 | 124 | 0 |
+| 30d | 2026-11-13 | 0 | 15 | 70 | 1 | 36 | 0 |
+| last60d | 2026-10-14 | 0 | 21 | 96 | 4 | 57 | 0 |
+| 90d | 2026-09-14 | 0 | 35 | 124 | 5 | 67 | 0 |
+| last180d | 2026-06-16 | 0 | 50 | 174 | 8 | 92 | 0 |
+| 360d | 2025-12-18 | 0 | 100 | 192 | 39 | 114 | 0 |
+| last720d | 2024-12-23 | 0 | 277 | 195 | 219 | 125 | 0 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for checkov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:42:10Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:27:54Z._
