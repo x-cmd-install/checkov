@@ -49,12 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 15 | 70 | 1 | 36 | 0 |
-| last60d | 2026-10-14 | 0 | 21 | 96 | 4 | 57 | 0 |
-| 90d | 2026-09-14 | 0 | 35 | 124 | 5 | 67 | 0 |
-| last180d | 2026-06-16 | 0 | 50 | 174 | 8 | 92 | 0 |
-| 360d | 2025-12-18 | 0 | 100 | 192 | 39 | 114 | 0 |
-| last720d | 2024-12-23 | 0 | 277 | 195 | 219 | 125 | 0 |
+| 30d | 2026-11-14 | 0 | 15 | 72 | 1 | 38 | 0 |
+| last60d | 2026-10-15 | 0 | 20 | 97 | 4 | 57 | 0 |
+| 90d | 2026-09-15 | 0 | 35 | 125 | 4 | 69 | 0 |
+| last180d | 2026-06-17 | 0 | 50 | 176 | 8 | 94 | 0 |
+| 360d | 2025-12-19 | 0 | 100 | 194 | 39 | 116 | 0 |
+| last720d | 2024-12-24 | 0 | 275 | 197 | 218 | 127 | 0 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for checkov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:27:54Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:54:32Z._
