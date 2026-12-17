@@ -11,7 +11,7 @@
 - repo: homebrew
   srcname: checkov
   visiblename: checkov
-  version: 3.4.14
+  version: 3.4.15
   origversion: null
   status: newest
   summary: Prevent cloud misconfigurations during build-time for IaC tools
@@ -90,7 +90,7 @@
   visiblename: checkov
   version: 3.4.14
   origversion: null
-  status: newest
+  status: outdated
   summary: Static code analysis tool for infrastructure-as-code
   maintainers:
     - mail@fabian-affolter.ch
