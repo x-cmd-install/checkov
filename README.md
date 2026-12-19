@@ -49,12 +49,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 14 | 87 | 0 | 49 | 0 |
-| last60d | 2026-10-19 | 0 | 20 | 112 | 4 | 67 | 0 |
-| 90d | 2026-09-19 | 0 | 33 | 145 | 4 | 82 | 0 |
-| last180d | 2026-06-21 | 0 | 50 | 195 | 8 | 107 | 0 |
-| 360d | 2025-12-23 | 0 | 100 | 215 | 38 | 129 | 0 |
-| last720d | 2024-12-28 | 0 | 275 | 218 | 217 | 140 | 0 |
+| 30d | 2026-11-19 | 0 | 14 | 93 | 0 | 53 | 0 |
+| last60d | 2026-10-20 | 0 | 18 | 117 | 4 | 71 | 0 |
+| 90d | 2026-09-20 | 0 | 33 | 150 | 4 | 87 | 0 |
+| last180d | 2026-06-22 | 0 | 50 | 202 | 8 | 113 | 0 |
+| 360d | 2025-12-24 | 0 | 100 | 222 | 38 | 135 | 0 |
+| last720d | 2024-12-29 | 0 | 275 | 225 | 217 | 146 | 0 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/checkov). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.4.15` | ✅ latest |
+| Nix unstable | `3.4.14` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -65,4 +74,4 @@ Install metadata for checkov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:05:56Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:57:23Z._
