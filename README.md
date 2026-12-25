@@ -17,7 +17,7 @@ Total: **742,583** lines of code across **9209** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 367,706 | 0 | 319 | 949 |
-| Python | 197,273 | 7,345 | 45,986 | 4699 |
+| Python | 197,273 | 7,346 | 45,986 | 4699 |
 | Hcl | 106,601 | 3,485 | 20,897 | 1572 |
 | Yaml | 54,273 | 1,483 | 1,300 | 1985 |
 | Css | 9,079 | 311 | 1,435 | 4 |
@@ -49,21 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 9 | 96 | 0 | 65 | 0 |
-| last60d | 2026-10-25 | 0 | 19 | 141 | 4 | 93 | 0 |
-| 90d | 2026-09-25 | 0 | 33 | 170 | 4 | 108 | 0 |
-| last180d | 2026-06-27 | 0 | 51 | 228 | 7 | 137 | 0 |
-| 360d | 2025-12-29 | 0 | 100 | 250 | 38 | 159 | 0 |
-| last720d | 2025-01-03 | 0 | 272 | 253 | 213 | 170 | 0 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/checkov). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.4.15` | ✅ latest |
-| Nix unstable | `3.4.14` | ⚠️ outdated |
+| 30d | 2026-11-25 | 0 | 10 | 98 | 0 | 60 | 0 |
+| last60d | 2026-10-26 | 0 | 20 | 147 | 4 | 95 | 0 |
+| 90d | 2026-09-26 | 0 | 34 | 176 | 4 | 110 | 0 |
+| last180d | 2026-06-28 | 0 | 51 | 233 | 7 | 139 | 0 |
+| 360d | 2025-12-30 | 0 | 101 | 256 | 38 | 161 | 0 |
+| last720d | 2025-01-04 | 0 | 273 | 259 | 213 | 172 | 0 |
 
 ## Improve this data
 
@@ -74,4 +65,4 @@ Install metadata for checkov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:54:50Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:53Z._
