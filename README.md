@@ -12,14 +12,14 @@ x install checkov
 
 ## Code insight
 
-Total: **742,723** lines of code across **9209** files in the top 5 languages.
+Total: **742,884** lines of code across **9214** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 367,706 | 0 | 319 | 949 |
-| Python | 197,310 | 7,349 | 45,989 | 4699 |
+| Python | 197,381 | 7,355 | 46,002 | 4699 |
 | Hcl | 106,704 | 3,531 | 20,945 | 1572 |
-| Yaml | 54,273 | 1,483 | 1,300 | 1985 |
+| Yaml | 54,363 | 1,484 | 1,300 | 1990 |
 | Css | 9,079 | 311 | 1,435 | 4 |
 
 ## OpenSSF Scorecard
@@ -49,12 +49,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 9 | 104 | 0 | 61 | 0 |
-| last60d | 2026-10-29 | 0 | 21 | 154 | 4 | 93 | 0 |
-| 90d | 2026-09-29 | 0 | 34 | 184 | 4 | 112 | 0 |
-| last180d | 2026-07-01 | 0 | 50 | 243 | 7 | 140 | 0 |
-| 360d | 2026-01-02 | 0 | 102 | 266 | 38 | 163 | 0 |
-| last720d | 2025-01-07 | 0 | 272 | 269 | 212 | 174 | 0 |
+| 30d | 2026-11-29 | 0 | 4 | 100 | 0 | 62 | 0 |
+| last60d | 2026-10-30 | 0 | 23 | 154 | 4 | 94 | 0 |
+| 90d | 2026-09-30 | 0 | 35 | 182 | 4 | 113 | 0 |
+| last180d | 2026-07-02 | 0 | 52 | 241 | 7 | 141 | 0 |
+| 360d | 2026-01-03 | 0 | 104 | 266 | 38 | 164 | 0 |
+| last720d | 2025-01-08 | 0 | 273 | 269 | 212 | 175 | 0 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/checkov). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.4.18` | ✅ latest |
+| Nix unstable | `3.4.14` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -65,4 +74,4 @@ Install metadata for checkov lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:02:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:03:06Z._
